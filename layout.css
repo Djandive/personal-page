@@ -8,7 +8,7 @@ body {
   padding: 2rem 1rem;
   font-family: system-ui, sans-serif;
   line-height: 1.6;
-  color: #b03a2e;
+  color: #222222;
   background-color: #fafafa;
 }
 
@@ -18,5 +18,5 @@ h1 {
 }
 
 header {
-  border-bottom: 2px solid #1f5f8b;
+  border-bottom: 2px solid #b03a2e;
 }
